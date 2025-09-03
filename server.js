@@ -18,7 +18,7 @@ const corsOptions = {
   origin: [
     "http://localhost:5173",
     "https://inventory-management-dashboard.netlify.app",
-    "https://inventory-management-123.netlify.app",
+    "https://inventory-management-demo-new.netlify.app",
   ],
   methods: ["GET", "POST", "PATCH", "DELETE"],
   credentials: true,
